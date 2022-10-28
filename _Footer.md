@@ -1,1 +1,1 @@
-Auther Kailasha Chandra S
+Author Kailasha Chandra S
